@@ -13,7 +13,17 @@ FetchContent_Declare(SFML
     SYSTEM)
 FetchContent_MakeAvailable(SFML)
 
-add_executable(main src/main.cpp)
+add_executable(main src/main.cpp
+        src/grid/Grid.cpp
+        src/grid/Grid.h
+        src/entities/Entity.h
+        src/entities/Entity.cpp
+        src/entities/Ant.h
+        src/entities/Ant.cpp
+        src/grid/GridSpace.h
+        src/grid/GridSpace.cpp
+)
+
 target_compile_features(main PRIVATE cxx_std_17)
 target_link_libraries(main PRIVATE SFML::Graphics)
 
